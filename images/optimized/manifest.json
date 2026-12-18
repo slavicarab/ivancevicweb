@@ -1,0 +1,152 @@
+{
+  "hero-workflow-code": {
+    "source_bytes": 1253904,
+    "source_sha256": "f85c4325bcc0355129018c9776509f35aeface3af4e3b125be55506c4c54d4f4",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "lossless": false,
+    "variants": [
+      {
+        "path": "images/optimized/hero-workflow-code-400.webp",
+        "width": 400,
+        "height": 225,
+        "bytes": 11522
+      },
+      {
+        "path": "images/optimized/hero-workflow-code-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 20476
+      },
+      {
+        "path": "images/optimized/hero-workflow-code-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 27390
+      },
+      {
+        "path": "images/optimized/hero-workflow-code-1200.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 44884
+      },
+      {
+        "path": "images/optimized/hero-workflow-code-1672.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 64470
+      }
+    ]
+  },
+  "slavica-portrait-enhanced": {
+    "source_bytes": 1830695,
+    "source_sha256": "ba04b0e5c6267849e63c7599680e1779d707c4b825bb981b1197a5fa6a0625aa",
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "lossless": false,
+    "variants": [
+      {
+        "path": "images/optimized/slavica-portrait-enhanced-400.webp",
+        "width": 400,
+        "height": 400,
+        "bytes": 17054
+      },
+      {
+        "path": "images/optimized/slavica-portrait-enhanced-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 38084
+      },
+      {
+        "path": "images/optimized/slavica-portrait-enhanced-800.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 56306
+      },
+      {
+        "path": "images/optimized/slavica-portrait-enhanced-1200.webp",
+        "width": 1200,
+        "height": 1200,
+        "bytes": 104516
+      },
+      {
+        "path": "images/optimized/slavica-portrait-enhanced-1254.webp",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 113016
+      }
+    ]
+  },
+  "screenshot_website": {
+    "source_bytes": 1061553,
+    "source_sha256": "6c6870047ed5b3ff59ac56eb5850d2dd2ceecbfd78d439c68286d9480f91428a",
+    "dimensions": [
+      1788,
+      815
+    ],
+    "lossless": true,
+    "variants": [
+      {
+        "path": "images/optimized/screenshot_website-1788.webp",
+        "width": 1788,
+        "height": 815,
+        "bytes": 672756
+      }
+    ]
+  },
+  "screenshot_app": {
+    "source_bytes": 96524,
+    "source_sha256": "be7719e803b6c5bda2a83061db9cbe95bcd4d6e1695cf0c8b2f4090aa8b5a89a",
+    "dimensions": [
+      1161,
+      809
+    ],
+    "lossless": true,
+    "variants": [
+      {
+        "path": "images/optimized/screenshot_app-1161.webp",
+        "width": 1161,
+        "height": 809,
+        "bytes": 35438
+      }
+    ]
+  },
+  "tutor_notebook_java": {
+    "source_bytes": 1471159,
+    "source_sha256": "de971f83d477a38b441624544af77575100ebeb4313bdb78b9e5a4cbfa86f379",
+    "dimensions": [
+      1890,
+      782
+    ],
+    "lossless": true,
+    "variants": [
+      {
+        "path": "images/optimized/tutor_notebook_java-1890.webp",
+        "width": 1890,
+        "height": 782,
+        "bytes": 897704
+      }
+    ]
+  },
+  "tutor_notebook_react": {
+    "source_bytes": 122201,
+    "source_sha256": "003e1f00868e152db39ca515c0c8f8ad294e7ce071a18497849d4e4e7587a6c3",
+    "dimensions": [
+      1847,
+      719
+    ],
+    "lossless": true,
+    "variants": [
+      {
+        "path": "images/optimized/tutor_notebook_react-1847.webp",
+        "width": 1847,
+        "height": 719,
+        "bytes": 43572
+      }
+    ]
+  }
+}
