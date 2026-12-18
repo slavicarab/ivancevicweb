@@ -16,7 +16,7 @@ This directory contains local test evidence and previews, not deployment assets.
 | Image | Original KiB | WebP variants (width: KiB) |
 |---|---:|---|
 | hero-workflow-code.png | 1224.5 | 400: 11.3, 640: 20.0, 800: 26.7, 1200: 43.8, 1672: 63.0 |
-| slavica-portrait-enhanced.png | 1787.8 | 400: 16.7, 640: 37.2, 800: 55.0, 1200: 102.1, 1254: 110.4 |
+| images/generic-avatar.svg | 1787.8 | 400: 16.7, 640: 37.2, 800: 55.0, 1200: 102.1, 1254: 110.4 |
 | screenshot_website.png | 1036.7 | 1788: 657.0 |
 | screenshot_app.png | 94.3 | 1161: 34.6 |
 | tutor_notebook_java.png | 1436.7 | 1890: 876.7 |

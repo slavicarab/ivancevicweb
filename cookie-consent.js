@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const KEY = 'ivancevic-cookie-consent';
+  const KEY = 'studio-cookie-consent';
   const VERSION = 1;
   const DAYS = 180;
   let loaded = false;
@@ -64,7 +64,7 @@
     window._paq = window._paq || [];
     window._paq.push(
       ['requireConsent'],
-      ['setTrackerUrl', 'https://matomo.ivancevicart.com/matomo.php'],
+      ['setTrackerUrl', 'https://matomo.example.org/matomo.php'],
       ['setSiteId', '2'],
       ['setVisitorCookieTimeout', DAYS * 86400],
       ['setSessionCookieTimeout', 1800],
@@ -73,7 +73,7 @@
     );
     const script = document.createElement('script');
     script.async = true;
-    script.src = 'https://matomo.ivancevicart.com/matomo.js';
+    script.src = 'https://matomo.example.org/matomo.js';
     document.head.appendChild(script);
   }
   const panel = document.createElement('section');

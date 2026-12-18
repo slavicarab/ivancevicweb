@@ -254,7 +254,7 @@ class ContactHandler(BaseHTTPRequestHandler):
 
         email_subject = f'Neue Anfrage von {name}'
         email_body = (
-            f'Neue Anfrage über ivancevicweb.com\n\n'
+            f'Neue Anfrage über example.com\n\n'
             f'Name: {name}\n'
             f'Firma: {company or "-"}\n'
             f'E-Mail: {email}\n'

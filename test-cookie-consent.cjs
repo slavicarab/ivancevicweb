@@ -2,7 +2,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
 const source = fs.readFileSync('cookie-consent.js', 'utf8');
-const key = 'ivancevic-cookie-consent';
+const key = 'studio-cookie-consent';
 function boot(initial, blocked = false) {
   const storage = new Map(initial ? [[key, initial]] : []);
   const events = {};
@@ -19,7 +19,7 @@ function boot(initial, blocked = false) {
   let panel;
   body.appendChild = el => { if (el.className === 'cookie-panel') panel = el; };
   const timers = [];
-  const sandbox = { document, window, location: {hostname:'www.ivancevicweb.com'}, localStorage: {getItem(k) { if (blocked) throw Error('blocked'); return storage.get(k) || null; }, setItem(k,v) { if (blocked) throw Error('blocked'); storage.set(k,v); }}, MutationObserver: class { observe() {} }, setTimeout(cb, delay) { timers.push({cb, delay}); return timers.length; }, clearTimeout() {}, Date };
+  const sandbox = { document, window, location: {hostname:'www.example.com'}, localStorage: {getItem(k) { if (blocked) throw Error('blocked'); return storage.get(k) || null; }, setItem(k,v) { if (blocked) throw Error('blocked'); storage.set(k,v); }}, MutationObserver: class { observe() {} }, setTimeout(cb, delay) { timers.push({cb, delay}); return timers.length; }, clearTimeout() {}, Date };
   vm.runInNewContext(source, sandbox);
   return {window, storage, scripts, deletes, nodes, panel, events, timers, click(choice) { panel.click({target:{dataset:{choice}}}); }};
 }
@@ -39,7 +39,7 @@ assert.equal(JSON.parse(fresh.storage.get(key)).analytics, false);
 const accepted = boot();
 accepted.click('accept');
 assert.equal(accepted.scripts.length, 1);
-assert.equal(accepted.scripts[0].src, 'https://matomo.ivancevicart.com/matomo.js');
+assert.equal(accepted.scripts[0].src, 'https://matomo.example.org/matomo.js');
 assert.equal(accepted.window._paq[0][0], 'requireConsent');
 assert.equal(accepted.window._paq.filter(cmd => cmd[0] === 'trackPageView').length, 1);
 accepted.click('reject');

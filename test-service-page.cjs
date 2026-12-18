@@ -51,11 +51,11 @@ for (const key of priceKeys) {
   assert.equal(html.match(pattern)[1], homepage.match(pattern)[1]);
 }
 assert(html.includes('src="cookie-consent.js"'));
-assert(html.includes(`rel="canonical" href="https://ivancevicweb.com/${filename}"`));
-assert(fs.readFileSync('sitemap.xml','utf8').includes(`https://ivancevicweb.com/${filename}`));
+assert(html.includes(`rel="canonical" href="https://example.com/${filename}"`));
+assert(fs.readFileSync('sitemap.xml','utf8').includes(`https://example.com/${filename}`));
 if (page === 'website') assert(html.includes('href="projects.html#website-projekt"'));
 if (page === 'maintenance') {
-  assert(html.includes('<title>Website-Wartung &amp; Betreuung in Österreich | Ivancevic Web</title>'));
+  assert(html.includes('<title>Website-Wartung &amp; Betreuung in Österreich | Studio Web</title>'));
   assert(html.includes('>Website-Wartung &amp; Betreuung für kleine Unternehmen</h1>'));
   assert(!/wordpress|woocommerce|typo3|\bcms\b/i.test(html));
   for (const lang of ['de', 'en']) {
@@ -67,7 +67,7 @@ if (page === 'maintenance') {
   assert(fs.readFileSync('index.html','utf8').includes('href="website-wartung.html" data-i18n="services.maintenance.more">Mehr erfahren</a>'));
 }
 if (page === 'seo') {
-  const title = 'SEO-Optimierung für Unternehmen in Österreich | Ivancevic Web';
+  const title = 'SEO-Optimierung für Unternehmen in Österreich | Studio Web';
   const meta = 'Professionelle SEO-Optimierung für kleine Unternehmen in Österreich. Wir verbessern die Sichtbarkeit Ihrer Website bei Google – auch bei bestehenden Websites.';
   assert(html.includes(`<title>${title}</title>`));
   assert(html.includes(`name="description" content="${meta}"`));
@@ -88,7 +88,7 @@ if (page === 'seo') {
   assert(html.includes('name="viewport" content="width=device-width, initial-scale=1.0"'));
 }
 if (page === 'profile') {
-  const title = 'Google Unternehmensprofil optimieren | Ivancevic Web';
+  const title = 'Google Unternehmensprofil optimieren | Studio Web';
   const meta = 'Google Unternehmensprofil erstellen und optimieren lassen. Local SEO, Google Maps Optimierung und laufende Betreuung für Unternehmen in Österreich.';
   assert(html.includes(`<title>${title}</title>`));
   assert(html.includes(`name="description" content="${meta}"`));
@@ -136,7 +136,7 @@ assert.equal(new Set(sitemapUrls).size, publicPages.length);
 for (const [name, html] of pages) {
   const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
   assert.equal(new Set(ids).size, ids.length, `Duplicate IDs in ${name}`);
-  const canonical = `https://ivancevicweb.com/${name === 'index.html' ? '' : name}`;
+  const canonical = `https://example.com/${name === 'index.html' ? '' : name}`;
   assert(html.includes(`rel="canonical" href="${canonical}"`));
   assert(sitemapUrls.includes(canonical));
   for (const match of html.matchAll(/\b(?:href|src)="([^"]+)"/g)) {

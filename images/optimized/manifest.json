@@ -40,47 +40,6 @@
       }
     ]
   },
-  "slavica-portrait-enhanced": {
-    "source_bytes": 1830695,
-    "source_sha256": "ba04b0e5c6267849e63c7599680e1779d707c4b825bb981b1197a5fa6a0625aa",
-    "dimensions": [
-      1254,
-      1254
-    ],
-    "lossless": false,
-    "variants": [
-      {
-        "path": "images/optimized/slavica-portrait-enhanced-400.webp",
-        "width": 400,
-        "height": 400,
-        "bytes": 17054
-      },
-      {
-        "path": "images/optimized/slavica-portrait-enhanced-640.webp",
-        "width": 640,
-        "height": 640,
-        "bytes": 38084
-      },
-      {
-        "path": "images/optimized/slavica-portrait-enhanced-800.webp",
-        "width": 800,
-        "height": 800,
-        "bytes": 56306
-      },
-      {
-        "path": "images/optimized/slavica-portrait-enhanced-1200.webp",
-        "width": 1200,
-        "height": 1200,
-        "bytes": 104516
-      },
-      {
-        "path": "images/optimized/slavica-portrait-enhanced-1254.webp",
-        "width": 1254,
-        "height": 1254,
-        "bytes": 113016
-      }
-    ]
-  },
   "screenshot_website": {
     "source_bytes": 1061553,
     "source_sha256": "6c6870047ed5b3ff59ac56eb5850d2dd2ceecbfd78d439c68286d9480f91428a",
